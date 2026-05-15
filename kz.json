@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "6a0722cba0999ca3c46644e1",
+    "privod": "back",
+    "cvetFar": "brown",
+    "bamper": "razorvav",
+    "polzovanie": true,
+    "numberProizdodstva": 25,
+    "countryOfProizvodstva": "Afrika",
+    "marka": "Puzotryas",
+    "age": 1,
+    "balance": "$3,989.10"
+  },
+  {
+    "_id": "6a0722cb2e93864bcedc0417",
+    "privod": "forward",
+    "cvetFar": "blue",
+    "bamper": "razorvav",
+    "polzovanie": true,
+    "numberProizdodstva": 25,
+    "countryOfProizvodstva": "Afrika",
+    "marka": "YarikSkorostrel",
+    "age": 4,
+    "balance": "$2,715.74"
+  },
+  {
+    "_id": "6a0722cb28ba1dc33b2da23c",
+    "privod": "forward",
+    "cvetFar": "blue",
+    "bamper": "celiy",
+    "polzovanie": false,
+    "numberProizdodstva": 67,
+    "countryOfProizvodstva": "EU",
+    "marka": "YarikSkorostrel",
+    "age": 7,
+    "balance": "$3,453.64"
+  },
+  {
+    "_id": "6a0722cbed7eec4ab8d5a9f4",
+    "privod": "forward",
+    "cvetFar": "blue",
+    "bamper": "razorvav",
+    "polzovanie": false,
+    "numberProizdodstva": 1488,
+    "countryOfProizvodstva": "EU",
+    "marka": "Vozduhan",
+    "age": 7,
+    "balance": "$1,015.04"
+  },
+  {
+    "_id": "6a0722cb329dd3d3392a7fbf",
+    "privod": "forward",
+    "cvetFar": "blue",
+    "bamper": "celiy",
+    "polzovanie": false,
+    "numberProizdodstva": 1488,
+    "countryOfProizvodstva": "EU",
+    "marka": "Puzotryas",
+    "age": 4,
+    "balance": "$1,895.56"
+  },
+  {
+    "_id": "6a0722cbd6cc8c3537f1368c",
+    "privod": "back",
+    "cvetFar": "brown",
+    "bamper": "razorvav",
+    "polzovanie": true,
+    "numberProizdodstva": 25,
+    "countryOfProizvodstva": "KZ",
+    "marka": "Puzotryas",
+    "age": 6,
+    "balance": "$2,464.92"
+  },
+  {
+    "_id": "6a0722cb49fd47c095987558",
+    "privod": "forward",
+    "cvetFar": "green",
+    "bamper": "celiy",
+    "polzovanie": true,
+    "numberProizdodstva": 1488,
+    "countryOfProizvodstva": "Afrika",
+    "marka": "Vozduhan",
+    "age": 3,
+    "balance": "$1,096.42"
+  }
+]
